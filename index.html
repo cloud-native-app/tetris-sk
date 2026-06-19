@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Classic Tetris game">
+    <section class="side-panel" aria-label="Game information">
+      <h1>Classic Tetris</h1>
+
+      <div class="preview-group">
+        <div class="preview-card">
+          <h2>Hold</h2>
+          <div id="hold" class="mini-grid" aria-label="Held piece"></div>
+        </div>
+        <div class="preview-card">
+          <h2>Next</h2>
+          <div id="next" class="mini-grid" aria-label="Next piece"></div>
+        </div>
+      </div>
+
+      <dl class="stats">
+        <div>
+          <dt>Score</dt>
+          <dd id="score">0</dd>
+        </div>
+        <div>
+          <dt>Level</dt>
+          <dd id="level">1</dd>
+        </div>
+        <div>
+          <dt>Lines</dt>
+          <dd id="lines">0</dd>
+        </div>
+      </dl>
+
+      <div class="buttons">
+        <button id="start-button" type="button">Start</button>
+        <button id="pause-button" type="button">Pause</button>
+      </div>
+
+      <div class="controls" aria-label="Keyboard controls">
+        <p><span>Move</span><kbd>←</kbd><kbd>→</kbd></p>
+        <p><span>Rotate</span><kbd>↑</kbd><kbd>X</kbd></p>
+        <p><span>Drop</span><kbd>↓</kbd><kbd>Space</kbd></p>
+        <p><span>Hold</span><kbd>C</kbd></p>
+        <p><span>Pause</span><kbd>P</kbd></p>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Tetris board">
+      <div id="board" class="board"></div>
+      <div id="message" class="message">
+        <strong>Press Enter</strong>
+        <span>or Start to play</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
